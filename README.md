@@ -13,5 +13,5 @@ To setup Proxmox and Windows Server 2022 refer to the following Videos:
 
 Next the Following Documents are showing how I setup my network within my server, joining devices to a domain,
 user account creation, and lastly group poliicy managment/administration:
-- [Network Setup](Documents/Network%Setup/Network_Homelab.docx)
+- [Network Setup](Documents/Network%Setup/Network_Homelab.pdf)
 - [Network Topology](Documents/Network_topology.png)
